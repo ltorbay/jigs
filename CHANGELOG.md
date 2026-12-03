@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.0
+
+- `skills/procedural-art`: method to turn repetitive hand-made pixel art into a seeded, size-independent generator (builder, blind critic, art bible corrected each round). Validated once, on a stone wall backdrop; the failed shader method and the other failures are recorded in the skill.
+
 ## 0.2.0
 
 - `tests/meta/claude_md_budget_suite.gd`: root CLAUDE.md budget sensor (30 KB / 200 lines), with a self-tested pure measurement. Registered in the example runner; README, PLAYBOOK and `CLAUDE.example.md` updated. Mutation-checked: 165 KB, 371 lines and a missing file each fail; exactly 30,720 bytes / 200 lines passes.

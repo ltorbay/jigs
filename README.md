@@ -15,6 +15,7 @@ A jig holds the work and guides the tool so the cut comes out the same every tim
 | `skills/backfill-spec` | Catch specs up after a direct edit, through a delta and the native archive, with a review gate. |
 | `skills/parallel-apply` | One implementer subagent per change in its own worktree, main-thread review, sequential cherry-pick; dated gotchas including measured model-choice cost. |
 | `skills/tech-audit` | Runtime-discovered, exhaustive-by-construction audit with an orthogonal dependency/seam agent. |
+| `skills/procedural-art` | Turn one piece of repetitive hand-made pixel art into a seeded generator that draws it at any size: builder agent, blind critics, an art bible the critic corrects, bake tool with a drift check; records what failed. |
 | `skills/device-drive` | Android over adb: dev APK, screenshot-and-tap navigation, logcat, save protection, A/B "before" build, stall bisection with shadow marks. |
 | `scripts/test.sh` | The one test command: per-path lock, throwaway `$HOME`, import-if-stale, `--quiet`, `[FAIL]`/`[DONE]` grep contract. |
 | `scripts/spec_index.sh` | Regenerates `openspec/specs/INDEX.md` from each spec's Purpose line. |
